@@ -18,8 +18,8 @@ For this project, Major technologies include:
     The non-functional requirement was focused on providing page security that would limit user access to pages without logging in or having the correct credentials. 
 
     3 primary new technologies introduced in this project were React and Spring Boot frameworks as well as mongoDB Atlas for the database. These technologies were chosen due to their popularity and challenging components makes working with the different technologies enjoyable and a great experience to learn new technologies.
-    A few diagrams and artifacts that played a key role in the development were sitemap, UML, and wireframes.UMLs provided the spring boot logic that will be needed for the application to run. It provides methods, classes, and variables that will be used in the application based on modules. This also was utilizing when understanding what type of rest service calls will be made in the application related to modules. 
-    UMLs provided the spring boot logic that will be needed for the application to run. It provides methods, classes, and variable that will be used in the application based on modules. This also was utilizing when understanding what type of rest service calls will be made in the application related to modules.
-
+    A few diagrams and artifacts that played a key role in the development were sitemap, UML, and wireframes.
+    UMLs provided the spring boot logic that will be needed for the application to run. It provides methods, classes, and variable that will be used in the application based on modules. This also was utilizing when understanding what type of rest service calls will be made in the application related to modules. 
+(CST-451 UMLs-User v2](https://user-images.githubusercontent.com/37851294/113533543-027e0600-9583-11eb-8770-4d1cca051d95.png))
     The wireframes provide are just two of the pages that the application has create workout and profile. Creating the wireframes was a large aspect of the design approach because it added a visual component of what methods and functions were needed to implement a user-friendly design.
 (![Senior Project Wireframes-Create Workout](https://user-images.githubusercontent.com/37851294/113532825-2e988780-9581-11eb-99a9-7da0264fe6e2.png))
