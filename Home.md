@@ -17,11 +17,22 @@ For this project, Major technologies include:
 
     The applications are deployed on two different cloud services. React is deployed on AWS and Spring Boot is on Heroku. Best practices that were utilized in the project were logging and global expectations in spring boot. Logging helped when deploying the applications to cloud services because it made locating the errors easier. To manage, the code changes both applications when deploying were creating using the build pipelines that the applications offered. By doing so it made git commits easier to manage when deploying the applications. DevOps principle applied is continuous testing. Through the process of creating the application, multiple tests were conducted on each functionality and module that the applications utilized.
     
-    A variety of function requirements were created to determine what functionality and aspect were vital to the project. An example of requirements that were added is that a user should be able to login into their account. Due to the vagueness of that functionality, the concept was broken down into how to level functional requirements outlined what that specific feature entailed such as being a member to log in, have a username and password that meets specific validation requirements.
-    The non-functional requirement was focused on providing page security that would limit user access to pages without logging in or having the correct credentials. 
+    A variety of function requirements were created to determine what functionality and aspect were vital to the project. 
+* User can Create an Account
+* User can Create an Exercise
+* User can Create a Workout
+* User can Create a Workout Week
+    
+The non-functional requirement was focused on providing page security that would limit user access to pages without logging in or having the correct credentials. 
 
-    3 primary new technologies introduced in this project were React and Spring Boot frameworks as well as mongoDB Atlas for the database. These technologies were chosen due to their popularity and challenging components makes working with the different technologies enjoyable and a great experience to learn new technologies.
-    A few diagrams and artifacts that played a key role in the development were sitemap, UML, and wireframes.
+    3 primary new technologies introduced in this project:
+* React 
+* Spring Boot 
+* mongoDB Atlas 
+    
+These technologies were chosen due to their popularity and challenging components makes working with the different technologies enjoyable and a great experience to learn new technologies.
+    
+A few diagrams and artifacts that played a key role in the development were sitemap, UML, and wireframes.
     UMLs provided the spring boot logic that will be needed for the application to run. It provides methods, classes, and variables that will be used in the application based on modules. This also was utilizing when understanding what type of rest service calls will be made in the application related to modules. 
 ![CST-451 UMLs-User v2](https://user-images.githubusercontent.com/37851294/113533712-6e606e80-9583-11eb-80db-8660b06cfb09.png)   
     The wireframes provide are just two of the pages that the application has create workout and profile. Creating the wireframes was a large aspect of the design approach because it added a visual component of what methods and functions were needed to implement a user-friendly design.
