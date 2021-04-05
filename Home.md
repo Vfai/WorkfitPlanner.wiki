@@ -1,5 +1,5 @@
 # Welcome to the WorkfitPlanner wiki!
-     Many people don’t exercise every day or even once a week. One in four people don’t engage in physical activity, putting such individuals at a possible health risk (Molina, 2018). Individuals don’t understand the importance of exercising and the positive effects it has on your body. The other issue people struggle with is knowing what exercises to do and how to accomplish their workout goals such as losing weight from working out. Fitness goals can be hard to accomplish if an individual is unsure how to meet that goal. To assist users with this issue the WorkFit website is a free application made to help users plan their weekly workouts. The users will be able to record information such as exercises, calorie count, and other important information that will be utilized to help the user meet their workout goals. The application’s simple design will allow users to create and customize their workout plans.   
+Overview of Project 
 For this project, Major technologies include:
 * Java: version 11
 * IDE Visual Studio Code version: 1.50.1
